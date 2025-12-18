@@ -1,0 +1,3 @@
+create database birds;
+use birds;
+select*from birds_in_schr;birds_in_schrbirds_in_schrdef_area_2004_2019
